@@ -75,3 +75,4 @@ No. Reinstalling an earlier version does not restore the removed 32-bit VST2 or 
 XLN Audio and DS-10 are trademarks of XLN Audio AB. This page describes the current Windows build of the plugin. Windows is a trademark of Microsoft Corporation. Preset files remain compatible with the version shown here.
 
 <!-- m:6d6377bf6a -->
+
